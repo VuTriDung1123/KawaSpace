@@ -21,7 +21,7 @@
     <body class="font-nunito antialiased bg-sakura-50 text-gray-800">
         <div class="min-h-screen">
             <!-- Header (Thanh điều hướng trên cùng) -->
-            @include('layouts.navigation')
+            <livewire:layout.navigation />
 
             <!-- Container chính: Cấu trúc Grid 3 cột -->
             <main class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
